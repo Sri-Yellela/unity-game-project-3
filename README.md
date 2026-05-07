@@ -1,24 +1,24 @@
-﻿# My Project 3
+﻿# Unity Game Project 3
 
-A Unity character-action project using C# player logic and 2D art assets.
+A Unity character-action prototype using C# player logic, animation assets, prefabs, and 2D art resources.
 
 ## Tech Stack
-![C%23](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 
 ## Features
-- Contains player behavior scripts
-- Uses Unity scenes, materials, animation controllers, and prefabs
-- Includes 2D character art assets for gameplay prototyping
+- Contains C# player behavior scripts
+- Uses Unity materials, animation controllers, and prefabs
+- Includes imported 2D character and environment assets
 
 ## Getting Started
 
 ### Prerequisites
-Unity Hub with a compatible Unity Editor version for the project; Visual Studio or Rider for C# editing.
+Unity Hub with a compatible Unity Editor version and Visual Studio or Rider for C# editing.
 
 ### Installation
 1. Open Unity Hub.
-1. Add this folder as an existing project.
-1. Open the main scene from `Assets/` and press Play in the Unity Editor.
+1. Add this folder as an existing Unity project.
+1. Open the main scene from `Assets/` and press Play.
 
 ## Project Structure
 ```text
@@ -31,10 +31,11 @@ Unity Hub with a compatible Unity Editor version for the project; Visual Studio 
 - .vsconfig
 - Assembly-CSharp.csproj
 - My project (3).sln
+- README.md
 ```
 
-## Course Context
-CS5540 game development coursework.
+## Academic Context
+Developed for CS5540 game development coursework.
 
 ---
 *Academic project - not intended for production use.*
